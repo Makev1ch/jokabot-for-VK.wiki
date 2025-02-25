@@ -12,10 +12,28 @@
 
 ![Screenshot 2025-02-25 at 21-45-19 TEST Настройки](https://github.com/user-attachments/assets/f3f29b88-0798-43b9-9368-464223cbd27a)
 
-## Цифры после слова club и будут являтся id
+# Цифры после слова club и будут являтся id
 
 Однако у вас может быть ситуация что вы создали уникальную ссылку для своего сообщества тогда необходимо посмотерть ниже и взять id под основной ссылкой
 
 ![Screenshot 2025-02-25 at 21-51-28 BГУСЬ Настройки](https://github.com/user-attachments/assets/610d5d03-5bbd-4392-a921-9896499f3fcd)
 
+# Отлично теперь мы можем перейти к получению API 
+
+* Во все тех же настройках перейдем во вкладку РАБОТА С АПИ
+
+![Screenshot 2025-02-25 at 22-04-46 TEST Ключи доступа](https://github.com/user-attachments/assets/84e4ee25-4b9c-4c6e-bb80-75806e484e86)
+
+* После нажимаем создать ключ и на всякий ставим все галочки
+
+![Screenshot 2025-02-25 at 22-04-40 TEST Ключи доступа](https://github.com/user-attachments/assets/845def13-a562-4129-b8c1-994cdde775ec)
+
+![Screenshot 2025-02-25 at 22-05-04 TEST Ключи доступа](https://github.com/user-attachments/assets/c54b83fb-4401-442f-a5b2-6b0de2096b30)
+
+
+# Потом потверждаем и вот он наш ключ
+
+![Screenshot 2025-02-25 at 22-05-33 TEST Ключи доступа](https://github.com/user-attachments/assets/029ae9d4-3819-40ed-8a16-c2d2cb78ee60)
+
+![Screenshot 2025-02-25 at 22-06-43 TEST Ключи доступа](https://github.com/user-attachments/assets/3bc286c5-97d1-47b6-a279-5facf7af5661)
 
