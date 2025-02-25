@@ -11,3 +11,7 @@
 
 ![Screenshot 2025-02-25 at 21-37-33 TEST](https://github.com/user-attachments/assets/6c8cdd11-a1b9-4f48-850c-d53865a2cc3c)
 
+* Изначально у нас откроется раздел с основной информацией где мы сможем взять id собщества
+
+
+
